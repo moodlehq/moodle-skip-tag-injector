@@ -33,7 +33,6 @@ Delete a file and a folder|public/repository/tests/behat/delete_files.feature
 Delete files using the select all checkbox|public/repository/tests/behat/delete_files.feature
 User preference concerning content visibility overrides site-wide default content visibility|public/contentbank/tests/behat/visibility.feature
 Create custom report with default setup|public/reportbuilder/tests/behat/customreports.feature
-Test force completed set to when previous complete|public/mod/scorm/tests/behat/multisco_review_mode.feature
 Duplicate custom report|public/reportbuilder/tests/behat/customreports.feature
 Altering a file should display licence list modal|public/files/tests/behat/license_help_modal.feature
 Recent files should display licence list modal|public/files/tests/behat/license_help_modal.feature

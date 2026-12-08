@@ -22,7 +22,6 @@ Users can create new content if they have the required permission|public/content
 Sending a message when 'User enter to send' is enabled|public/message/tests/behat/message_manage_preferences.feature
 Preview a user preset as single view template in database|public/mod/data/tests/behat/preview_preset.feature
 Block a user|public/message/tests/behat/block_user.feature
-Check activities using topics and weeks formats, and paged mode and not paged mode|public/course/tests/behat/course_controls.feature
 Try to send a message to a private conversation is not contact but you are allowed to send a message|public/message/tests/behat/message_send_messages.feature
 Teacher can replace its own H5P files|public/contentbank/contenttype/h5p/tests/behat/teacher_replace_content.feature
 The view action for sections displays the single section page|public/course/format/tests/behat/section_page.feature
@@ -33,7 +32,6 @@ Delete a file and a folder|public/repository/tests/behat/delete_files.feature
 Delete files using the select all checkbox|public/repository/tests/behat/delete_files.feature
 User preference concerning content visibility overrides site-wide default content visibility|public/contentbank/tests/behat/visibility.feature
 Create custom report with default setup|public/reportbuilder/tests/behat/customreports.feature
-Test force completed set to when previous complete|public/mod/scorm/tests/behat/multisco_review_mode.feature
 Duplicate custom report|public/reportbuilder/tests/behat/customreports.feature
 Altering a file should display licence list modal|public/files/tests/behat/license_help_modal.feature
 Recent files should display licence list modal|public/files/tests/behat/license_help_modal.feature
