@@ -11,18 +11,11 @@ As teacher, I can see the completion status of students in the workshop activity
 Deleting users who have unread messages sent or received|public/user/tests/behat/delete_users.feature
 Manual creation of basic custom profile fields|public/user/tests/behat/custom_profile_fields_manual.feature
 Users can see the Add button if there is content type available for creation|public/contentbank/tests/behat/edit_content.feature
-Block a user who then gets an elevated role|public/message/tests/behat/block_user.feature
 Preview a user preset as list view template in database|public/mod/data/tests/behat/preview_preset.feature
 Apply user preset from preview in database|public/mod/data/tests/behat/preview_preset.feature
 View full profiles of someone in the same group in a course with separate groups.|public/user/tests/behat/view_full_profile.feature
-Send a 'contact request' to someone to add a contact|public/message/tests/behat/message_drawer_manage_contacts.feature
-Unsent messages will notify users and give them a chance to send it|public/message/tests/behat/message_send_messages.feature
-Decline a 'contact request' from someone|public/message/tests/behat/message_drawer_manage_contacts.feature
 Users can create new content if they have the required permission|public/contentbank/tests/behat/edit_content.feature
-Sending a message when 'User enter to send' is enabled|public/message/tests/behat/message_manage_preferences.feature
 Preview a user preset as single view template in database|public/mod/data/tests/behat/preview_preset.feature
-Block a user|public/message/tests/behat/block_user.feature
-Try to send a message to a private conversation is not contact but you are allowed to send a message|public/message/tests/behat/message_send_messages.feature
 Teacher can replace its own H5P files|public/contentbank/contenttype/h5p/tests/behat/teacher_replace_content.feature
 The view action for sections displays the single section page|public/course/format/tests/behat/section_page.feature
 Bulk selection in small devices|public/course/format/tests/behat/bulk_select.feature
